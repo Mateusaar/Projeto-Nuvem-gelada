@@ -77,6 +77,7 @@ nova verificação para confirmar que todos os recursos continuavam funcionando.
 - Link do repositório:
 https://github.com/Mateusaar/Projeto-Nuvem-gelada.git
 - Link do site publicado:
+https://mateusaar.github.io/Projeto-Nuvem-gelada/
 
 --
 
